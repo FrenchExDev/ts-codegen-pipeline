@@ -1,0 +1,498 @@
+{
+  "TSCP-ATOMIC-COMMIT": {
+    "commitOnlyTouchesOutDir": [
+      {
+        "file": "src/virtfs/commit.js.ts",
+        "symbol": "commitTo"
+      }
+    ],
+    "commitProducesByteIdenticalOutDir": [
+      {
+        "file": "src/virtfs/commit.js.ts",
+        "symbol": "commitTo"
+      }
+    ],
+    "commitPurgesObsoleteOutputs": [
+      {
+        "file": "src/virtfs/commit.js.ts",
+        "symbol": "commitTo"
+      },
+      {
+        "file": "src/virtfs/commit.js.ts",
+        "symbol": "scanExistingGeneratedFiles"
+      }
+    ],
+    "commitWritesViaTmpThenRename": [
+      {
+        "file": "src/virtfs/commit.js.ts",
+        "symbol": "commitTo"
+      }
+    ],
+    "failedRenameLeavesNoTmpFiles": [
+      {
+        "file": "src/virtfs/commit.js.ts",
+        "symbol": "commitTo"
+      }
+    ],
+    "propertyDiskUntouchedOnRunError": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "propertyEmittedSetEqualsDiskAfterCommit": [
+      {
+        "file": "src/virtfs/commit.js.ts",
+        "symbol": "commitTo"
+      },
+      {
+        "file": "src/virtfs/commit.js.ts",
+        "symbol": "scanExistingGeneratedFiles"
+      }
+    ]
+  },
+  "TSCP-DECORATOR-DISCOVERY": {
+    "aliasedImportIsNotDiscovered": [
+      {
+        "file": "src/scan/find-decorated.js.ts",
+        "symbol": "findDecorated"
+      }
+    ],
+    "findsDecoratorOnAccessorDeclaration": [
+      {
+        "file": "src/scan/find-decorated.js.ts",
+        "symbol": "findDecorated"
+      }
+    ],
+    "findsDecoratorOnClassDeclaration": [
+      {
+        "file": "src/attributes.js.ts",
+        "symbol": "Generate"
+      },
+      {
+        "file": "src/scan/find-decorated.js.ts",
+        "symbol": "findDecorated"
+      }
+    ],
+    "findsDecoratorOnMethodDeclaration": [
+      {
+        "file": "src/scan/find-decorated.js.ts",
+        "symbol": "findDecorated"
+      }
+    ],
+    "findsDecoratorOnPropertyDeclaration": [
+      {
+        "file": "src/scan/find-decorated.js.ts",
+        "symbol": "findDecorated"
+      }
+    ],
+    "ignoresParameterDecoratorInV1": [
+      {
+        "file": "src/scan/find-decorated.js.ts",
+        "symbol": "findDecorated"
+      }
+    ],
+    "parsesObjectArgumentLiterally": [
+      {
+        "file": "src/scan/find-decorated.js.ts",
+        "symbol": "findDecorated"
+      }
+    ],
+    "parsesStringAndNumberArguments": [
+      {
+        "file": "src/scan/find-decorated.js.ts",
+        "symbol": "findDecorated"
+      }
+    ],
+    "propertyStackingPreservesEachKind": [
+      {
+        "file": "src/scan/find-decorated.js.ts",
+        "symbol": "findDecorated"
+      }
+    ],
+    "propertyTargetFilterPartitionsHits": [
+      {
+        "file": "src/scan/find-decorated.js.ts",
+        "symbol": "findDecorated"
+      }
+    ],
+    "stackingReturnsAllHitsInSourceOrder": [
+      {
+        "file": "src/scan/find-decorated.js.ts",
+        "symbol": "findDecorated"
+      }
+    ],
+    "targetKindFilterHasNoLeakage": [
+      {
+        "file": "src/scan/find-decorated.js.ts",
+        "symbol": "findDecorated"
+      }
+    ]
+  },
+  "TSCP-DRIFT-DETECTION": {
+    "verifyDetectsHandEdit": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      },
+      {
+        "file": "src/emit/verify.js.ts",
+        "symbol": "verifyAgainstDisk"
+      },
+      {
+        "file": "src/virtfs/commit.js.ts",
+        "symbol": "commitTo"
+      }
+    ],
+    "verifyDetectsRegenerationDrift": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "wb"
+      },
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      },
+      {
+        "file": "src/emit/verify.js.ts",
+        "symbol": "verifyAgainstDisk"
+      }
+    ],
+    "verifyEmitsSG0010ForHandEdit": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      },
+      {
+        "file": "src/emit/verify.js.ts",
+        "symbol": "verifyAgainstDisk"
+      },
+      {
+        "file": "src/virtfs/commit.js.ts",
+        "symbol": "commitTo"
+      }
+    ],
+    "verifyEmitsSG0011ForRegenerationDrift": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      },
+      {
+        "file": "src/emit/verify.js.ts",
+        "symbol": "verifyAgainstDisk"
+      }
+    ],
+    "verifyExitsNonZeroOnMaxIterations": [
+      {
+        "file": "src/emit/verify.js.ts",
+        "symbol": "verifyAgainstDisk"
+      }
+    ],
+    "verifyExitsZeroOnCleanState": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      },
+      {
+        "file": "src/emit/verify.js.ts",
+        "symbol": "verifyAgainstDisk"
+      },
+      {
+        "file": "src/virtfs/commit.js.ts",
+        "symbol": "commitTo"
+      }
+    ],
+    "verifyNeverWritesToDisk": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      },
+      {
+        "file": "src/emit/verify.js.ts",
+        "symbol": "verifyAgainstDisk"
+      },
+      {
+        "file": "src/virtfs/commit.js.ts",
+        "symbol": "commitTo"
+      }
+    ]
+  },
+  "TSCP-FIXPOINT-TERMINATION": {
+    "failsWithSG0030WhenMaxIterationsReached": [
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      }
+    ],
+    "generatorsInvokedInIdLexicographicOrder": [
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      }
+    ],
+    "leavesDiskUntouchedOnError": [
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      }
+    ],
+    "leavesDiskUntouchedOnNonConvergence": [
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      }
+    ],
+    "propertyConvergenceForPureIdempotentGenerators": [
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      }
+    ],
+    "reportsIterationCountInDiagnostics": [
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      }
+    ],
+    "terminatesWhenNoGeneratorEmitsAnything": [
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      }
+    ],
+    "twoConsecutiveRunsProduceIdenticalOutputs": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "wb"
+      },
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      }
+    ]
+  },
+  "TSCP-GENERATED-FILE-BANNER": {
+    "bannerCarriesProducerAndIteration": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "extractMeta"
+      },
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      }
+    ],
+    "bannerCarriesSha256ContentHash": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "extractMeta"
+      },
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "sha256Short"
+      },
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      }
+    ],
+    "bannerHasFourLineEnvelope": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      }
+    ],
+    "bannerHasNoTimestampOrRandomness": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      }
+    ],
+    "bannerRoundTripPreservesBody": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "extractBody"
+      },
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      }
+    ],
+    "contentHashSelfConsistent": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "verifyBanneredHash"
+      },
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      }
+    ],
+    "propertyBannerDeterministic": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "sha256Short"
+      },
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      }
+    ],
+    "propertyBannerRoundTrip": [
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "extractBody"
+      },
+      {
+        "file": "src/emit/banner.js.ts",
+        "symbol": "withBanner"
+      }
+    ]
+  },
+  "TSCP-INCREMENTAL-DELTA": {
+    "deltaEmptyAtIterationZero": [
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      }
+    ],
+    "deltaLastIterationMatchesPriorEmissions": [
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      }
+    ],
+    "deltaSinceStartIsCumulative": [
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      }
+    ],
+    "filterEmittedSinceReturnsExpectedSlice": [
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      },
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "propertyDeltaConsistentWithJournal": [
+      {
+        "file": "src/runner/run-fixpoint.js.ts",
+        "symbol": "runFixpoint"
+      }
+    ]
+  },
+  "TSCP-STRICTLY-ADDITIVE-EMISSION": {
+    "propertyDiskOutsideOutDirByteIdentical": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "propertyRejectsPathTraversal": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "rejectionLeavesVirtFsUnchanged": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "rejectsAbsolutePath": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "rejectsNormalizedTraversal": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "rejectsRelativeParentEscape": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "rejectsWindowsAbsolutePath": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "userSrcUntouchedAfterRun": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "userSrcUntouchedAfterRunError": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ]
+  },
+  "TSCP-VIRTUAL-FS-ISOLATION": {
+    "addSourceIsIdempotent": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "divergenceLeavesVirtFsUnchanged": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "identicalContentsAreNoop": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "midIterationThrowLeavesDiskUntouched": [
+      {
+        "file": "src/virtfs/create.js.ts",
+        "symbol": "createVirtFs"
+      }
+    ],
+    "noWriteUntilCommitPhase": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "projectIsConstructedWithUseInMemoryFileSystem": [
+      {
+        "file": "src/virtfs/create.js.ts",
+        "symbol": "createVirtFs"
+      },
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "sameProducerCanUpdateOwnEmission": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ],
+    "twoGeneratorsSamePathDifferentContentsTriggersSG0020": [
+      {
+        "file": "src/virtfs/internal.js.ts",
+        "symbol": "buildVirtFs"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "@frenchexdev/ts-codegen-pipeline",
+  "version": "0.0.1",
+  "description": "Roslyn-style multi-stage TypeScript source generator pipeline (virtFS + fixpoint + atomic commit). Companion to @frenchexdev/build-pipeline.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "sourcegen": "./bin/sourcegen-entry.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./attributes": {
+      "types": "./dist/attributes.d.ts",
+      "import": "./dist/attributes.js",
+      "default": "./dist/attributes.js"
+    },
+    "./types": {
+      "types": "./dist/types.d.ts",
+      "import": "./dist/types.js",
+      "default": "./dist/types.js"
+    }
+  },
+  "dependencies": {
+    "@frenchexdev/requirements-core": "workspace:*",
+    "@frenchexdev/requirements-lib": "workspace:*",
+    "@frenchexdev/requirements-styles": "workspace:*",
+    "chokidar": "^4.0.0",
+    "commander": "catalog:",
+    "ts-morph": "^24.0.0"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.4"
+  },
+  "devDependencies": {
+    "@frenchexdev/build-pipeline": "workspace:*",
+    "@types/node": "catalog:",
+    "@vitest/coverage-v8": "catalog:",
+    "fast-check": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run --coverage",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "dist/**/*.d.ts.map",
+    "bin/"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Stéphane Erard <stephane.erard@gmail.com> (https://serard.dev)"
+}
